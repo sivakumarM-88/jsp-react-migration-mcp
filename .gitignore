@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Test + coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime state (keep the dir, drop the contents)
+state/*.db
+state/*.db-*
+logs/*.jsonl
+output/*
+!output/.gitkeep
+reports/validation/*/
+
+# Secrets + editor
+.env
+.DS_Store

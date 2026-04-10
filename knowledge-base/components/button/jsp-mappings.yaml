@@ -1,0 +1,11 @@
+component: Button
+mappings:
+  - jsp_pattern: "input[type=submit]"
+    pattern_type: html_tag
+    component: Button
+    confidence: 0.9
+    notes: "Submit button on a form"
+  - jsp_pattern: "button"
+    pattern_type: html_tag
+    component: Button
+    confidence: 0.85

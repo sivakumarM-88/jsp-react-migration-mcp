@@ -1,0 +1,38 @@
+# Migration tool configuration. Env vars (prefix MIG_) override these.
+#
+# This tool does NOT call any LLM provider directly. LLM reasoning runs
+# through GitHub Copilot Chat (or another MCP client) via the MCP server
+# exposed by `src.mcp_server` (launched with `migrate serve-mcp`).
+
+workspace_root: "."
+source_dir: "source"
+output_dir: "output"
+kb_dir: "knowledge-base"
+state_dir: "state"
+reports_dir: "reports"
+logs_dir: "logs"
+db_path: "state/migration.db"
+
+# Model hints (recorded in run metadata + shown in reports; NOT used to
+# call an API — Copilot Chat picks the actual model).
+preferred_model: "claude-sonnet-4-5"
+fallback_model: "claude-opus-4-6"
+
+# Worker / orchestration (deterministic stages only: parse, analyze,
+# validate. The migrate stage is driven externally via MCP.)
+workers: 4
+worker_heartbeat_s: 30
+stale_claim_threshold_s: 300
+max_attempts: 3
+
+# Migration payload caps (bounds what prepare_migration hands to the client)
+max_prompt_source_bytes: 20000
+max_candidate_components: 12
+
+# Validator timeouts
+tsc_timeout_s: 120
+eslint_timeout_s: 90
+
+# Logging
+log_level: "INFO"
+log_json: true

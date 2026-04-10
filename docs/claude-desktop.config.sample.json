@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jsp-migration": {
+      "command": "/absolute/path/to/migration-workspace/.venv/bin/python",
+      "args": ["-m", "src.cli", "serve-mcp"],
+      "cwd": "/absolute/path/to/migration-workspace",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

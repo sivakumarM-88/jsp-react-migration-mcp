@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/github/vscode-copilot-chat/main/schemas/mcp.schema.json",
+  "servers": {
+    "jsp-migration": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["-m", "src.cli", "serve-mcp"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

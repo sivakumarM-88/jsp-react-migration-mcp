@@ -1,0 +1,11 @@
+component: DataTable
+mappings:
+  - jsp_pattern: "c:forEach"
+    pattern_type: taglib
+    component: DataTable
+    confidence: 0.7
+    notes: "Iterating rows in a <table>"
+  - jsp_pattern: "table"
+    pattern_type: html_tag
+    component: DataTable
+    confidence: 0.6

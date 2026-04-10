@@ -1,0 +1,13 @@
+rules:
+  - rule_id: BTN-001
+    title: "Modal.visible → Modal.open"
+    kind: rename
+    from_pattern: "visible"
+    to_pattern: "open"
+    breaking: true
+  - rule_id: TBL-001
+    title: "DataTable.data → DataTable.rows"
+    kind: rename
+    from_pattern: "data"
+    to_pattern: "rows"
+    breaking: true
